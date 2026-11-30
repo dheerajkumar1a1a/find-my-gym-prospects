@@ -1,6 +1,6 @@
 {
-  "run_id": "run_mwtmm22c",
-  "at": "2026-11-23T18:55:44.628Z",
+  "run_id": "run_mx3os1ra",
+  "at": "2026-11-30T19:54:05.158Z",
   "scope": {
     "market": "gyms",
     "geo": "Pune",
@@ -9,9 +9,9 @@
   },
   "window_days": 365,
   "counts": {
-    "items_scanned": 56,
-    "opportunities": 1,
-    "rejected": 55,
+    "items_scanned": 55,
+    "opportunities": 2,
+    "rejected": 53,
     "duplicates": 0
   },
   "sources": [
@@ -21,7 +21,7 @@
       "queries": 7,
       "ok": 7,
       "failed": 0,
-      "items": 6,
+      "items": 4,
       "errors": []
     },
     {
@@ -30,7 +30,7 @@
       "queries": 7,
       "ok": 7,
       "failed": 0,
-      "items": 62,
+      "items": 60,
       "errors": []
     },
     {
@@ -57,44 +57,44 @@
   "ai": {
     "status": "ok",
     "model": "nvidia/nemotron-3-ultra-550b-a55b",
-    "assessed": 1,
+    "assessed": 2,
     "failed": 0,
-    "ms": 22450,
+    "ms": 25994,
     "error": null
   },
   "opportunities": [
     {
-      "id": "suniel-shetty|wanowrie|opening",
-      "gym": "Suniel Shetty",
-      "locality": "Wanowrie",
-      "event_type": "opening",
-      "published_at": "2026-10-21",
-      "event_date": "2026-10-21",
+      "id": "tungsten-fitness-club||expansion",
+      "gym": "Tungsten Fitness Club",
+      "locality": "Pune (locality not stated)",
+      "event_type": "expansion",
+      "published_at": "2026-11-24",
+      "event_date": "2026-11-24",
       "date_semantics": "publication date from the feed; the opening date itself is not established",
-      "headline": "Suniel Shetty inaugurates Tungsten Fitness Club flagship Pune centre in Wanowrie - ANI News",
-      "evidence": "Suniel Shetty inaugurates Tungsten Fitness C",
-      "source_name": "Google News",
-      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1lGZGwwR2gwU0RPc2R6aEJ1OU5rVlJtM1Y1NkJTWTRUVnNFNnhicUJoRFhYVVRRaG5INEJWc05sYnl1eTB5bUY1bzBSczYyZnpSbXRjZzdwTFBfVHVJMlRmOUc2OVlmNUJIMUhqcUhWSGZjcUdZWUx6WGk4M3BoZ2V4c3VjYWVUUjdlcWZMVEhqOHNpR0hycmJjRl9KeGMwamQ3OUpfUEZmTTU5UW9yX25aZXhENE5pcU5tVE5OYlpUT05hX3VQY0M4ZElTWDRnVGc?oc=5",
-      "source_resolvable": false,
+      "headline": "Tungsten Fitness Club Opens Belapur Centre, Its 7th Branch and 3rd Franchise in Six Months, Suniel Shetty Inaugurates",
+      "evidence": "Preferred Source Google Discover PNN Pune (Maharashtra) [India], November 24: Tungsten Fitness Club (TFC) has opened its Belapur centre, taking its network to seven branches. It is the brand’s third ...",
+      "source_name": "theprint.in",
+      "source_url": "https://theprint.in/ani-press-releases/tungsten-fitness-club-opens-belapur-centre-its-7th-branch-and-3rd-franchise-in-six-months-suniel-shetty-inaugurates/3107495/",
+      "source_resolvable": true,
       "also_reported_by": [],
       "scores": {
-        "evidence": 3,
-        "timing": 4,
+        "evidence": 4,
+        "timing": 5,
         "relevance": 5
       },
-      "act_now": 25,
-      "best_evidence": 23,
+      "act_now": 29,
+      "best_evidence": 27,
       "stage": {
         "tier": "C",
         "label": "Stage C · premium launch",
         "note": "Right trigger, wrong time for you. No case study yet, so this is a park-and-revisit, not a call this week."
       },
       "offer": {
-        "offer": "Founding-member launch funnel",
-        "service": "Digital Launch System",
-        "next_action": "Audit their pre-launch enquiry path, then pitch a launch landing page with trial booking."
+        "offer": "Branch pages and lead routing",
+        "service": "Digital Launch System + Lead Conversion",
+        "next_action": "Check whether the new branch exists on their site yet, then pitch branch pages and enquiry routing."
       },
-      "why_now": "Suniel Shetty opened or is opening in Wanowrie, reported 21 Oct 2026. Founding-member launch funnel becomes relevant now.",
+      "why_now": "Tungsten Fitness Club is expanding, reported 24 Nov 2026. Branch pages and lead routing becomes relevant now.",
       "unknowns": [
         "Whether they have a budget for this",
         "Who actually decides",
@@ -104,29 +104,88 @@
         "buyer_category": "gym",
         "relevant_buyer": true,
         "event_timing": "completed",
-        "service_fit": "marketing systems for new gym launch",
-        "why": "The headline states Suniel Shetty inaugurated Tungsten Fitness Club's flagship Pune centre in Wanowrie, indicating a completed gym opening.",
-        "next_action": "Reach out to Tungsten Fitness Club management this week to propose marketing systems for their newly opened Wanowrie flagship location.",
+        "service_fit": "multi-location franchise marketing automation",
+        "why": "Tungsten Fitness Club has opened its 7th branch (Belapur) and 3rd franchise in six months, signaling rapid multi-site growth that typically demands centralized marketing systems.",
+        "next_action": "Contact Tungsten Fitness Club’s headquarters this week to propose a franchise marketing platform demo.",
         "unknowns": [
-          "Actual gym name (headline says Tungsten Fitness Club, not Suniel Shetty)",
-          "Gym size, budget, or decision-maker contact details",
-          "Whether they have existing marketing systems or need new ones",
-          "Exact opening date beyond publication date"
+          "Full excerpt cut off – missing details on franchise model, marketing budget, decision-maker names",
+          "Belapur locality specifics (likely Navi Mumbai, not Pune)"
         ],
         "evidence_supports": [
-          "Suniel Shetty inaugurates Tungsten Fitness Club flagship Pune centre in Wanowrie"
+          "\"has opened its Belapur centre, taking its network to seven branches\"",
+          "\"third franchise in six months\"",
+          "\"Suniel Shetty Inaugurates\""
         ],
-        "confidence": 3
+        "confidence": 5
+      },
+      "assessment_status": "ok"
+    },
+    {
+      "id": "jehangir-wellness|viman-nagar|expansion",
+      "gym": "Jehangir Wellness",
+      "locality": "Viman Nagar",
+      "event_type": "expansion",
+      "published_at": "2026-02-11",
+      "event_date": "2026-02-11",
+      "date_semantics": "publication date from the feed; the opening date itself is not established",
+      "headline": "Jehangir Wellness Centre Expands Its Footprint in Pune with Second Centre at Viman Nagar - ANI News",
+      "evidence": "Jehangir Wellness Centre Expands Its Fo",
+      "source_name": "Google News",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPS0Q1V3R5ZEJyU2ZLd3N1bXNqSTF3SnFLYUtMSFVFZGpCclpHTW9Jb3UzcWFqN0tQSXplXzlReUhSSXF3aUpJVXhLN0daODlqZ3lHQXE2S2Q5aXliLWw1bGkxT2RDb0h1WEJwWFdxTU1EcWlMR0FjaUZ6UkxlUEJMM19lM0VkUVB2c1JSMUlrWXh1bUJDYTRCVzctZUE3ZFF5WFM4ZDItS3pjM0R1elNTdDJYUEh1S3hpWFFtaVhwdjVOd1BmUlo0cGl2SFhFcHFjMW9yajNR?oc=5",
+      "source_resolvable": false,
+      "also_reported_by": [],
+      "scores": {
+        "evidence": 3,
+        "timing": 2,
+        "relevance": 5
+      },
+      "act_now": 19,
+      "best_evidence": 21,
+      "stage": {
+        "tier": "A",
+        "label": "Stage A · fits your current stage",
+        "note": "No premium cue in the coverage. Verify size and decision-maker before pitching."
+      },
+      "offer": {
+        "offer": "Branch pages and lead routing",
+        "service": "Digital Launch System + Lead Conversion",
+        "next_action": "Check whether the new branch exists on their site yet, then pitch branch pages and enquiry routing."
+      },
+      "why_now": "Jehangir Wellness is expanding in Viman Nagar, reported 11 Feb 2026. Branch pages and lead routing becomes relevant now.",
+      "unknowns": [
+        "Whether they have a budget for this",
+        "Who actually decides",
+        "Whether they already have a vendor or agency"
+      ],
+      "assessment": {
+        "buyer_category": "gym",
+        "relevant_buyer": true,
+        "event_timing": "unclear",
+        "service_fit": "marketing systems for new location launch",
+        "why": "Headline states Jehangir Wellness Centre is expanding its footprint in Pune with a second centre at Viman Nagar, indicating a gym opening a new location.",
+        "next_action": "Contact Jehangir Wellness decision-makers this week to propose marketing-system support for the Viman Nagar launch.",
+        "unknowns": [
+          "Exact opening date of the Viman Nagar centre",
+          "Size and budget for the new location",
+          "Name of the marketing decision-maker",
+          "Whether marketing systems have already been procured"
+        ],
+        "evidence_supports": [
+          "Jehangir Wellness Centre Expands Its Footprint in Pune with Second Centre at Viman Nagar"
+        ],
+        "confidence": 4
       },
       "assessment_status": "ok"
     }
   ],
   "views": {
     "act_now": [
-      "suniel-shetty|wanowrie|opening"
+      "tungsten-fitness-club||expansion",
+      "jehangir-wellness|viman-nagar|expansion"
     ],
     "best_evidence": [
-      "suniel-shetty|wanowrie|opening"
+      "tungsten-fitness-club||expansion",
+      "jehangir-wellness|viman-nagar|expansion"
     ]
   },
   "rejected": [
@@ -138,18 +197,25 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWWc2cnlOUDN4N29vUzBmSS1vQUhsWjhuSjMzVEdWaWNacVBKTjJyWTJyaXhFbXVkRmpZbjYwZVpGNkN1WW4xeE9kejViRUhZN2F0bFFjVkxCaVEtcEVjUVFnVVEtMzFZN3FzcTJvRHpqN2JqWkZZZEZvbWdtNThfLTA3SDZMdTVjeDdHclUzY3Z0bnVqLW9xY2lQRENzaW1kWUZLbDM0aTd4S0d6Y09kYUxmTQ?oc=5"
     },
     {
-      "name": "\"Gym First\": 61-Year-Old Pune Woman Fitness Dedication Goes Viral - ND",
-      "reason": "no event",
-      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
+      "name": "UFC GYM",
+      "reason": "outside Pune",
+      "detail": "no Pune reference in the item",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcV9PTVR0dXg0bEVfdXJ5ZEdJQmctSmpNc3pHTE9iWGRFbWkwZldxLXp0U0wzc0lFRkdWNEcyU041cGVRWTdFdm5fTkpwc1dONEtrdjB5dlc0SjBhZ2dzRWV4emN6ZGdhNVJVWEU2aVFLMkVKM29yZjVTM1piaXgwa1lneHpXS255dGtZRy1VWWpkTDl1MXF0czRJTk8telJGRXpv0gGrAUFVX3lxTFBCSFFnY3dFdWFWWjFMWldZeDFqUDhmZF94N0xXU2d1SGt3QTY0SmtaQ1NwMHB3UllMVElJR2VGMGFfSHp1LWZYMVBGNmM4ZDR6OVJBVlY1RzExUEd4Vk9RSm9oMjhTX1FVZHQ1ZlpmbHVScDFTM0hoRzdCb2doUWJpZnByRDF3bUFpa1dsX0xrT2dpdDJMU0tydDk4QWtYRnVlUEprVmtYeE1OVQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYTNueDBKd0haVVRQbXl6LUJqaTA5U2dwR2NoM2hJT29mdmMxVjViZFpISThDT3FiRDNpTUlTUkFrVnBOMXVxT0pLZlVTNG9HbkhQaHg1aEgwX1A2WlF2SHhsbW90XzQwSnBjQnZoUWswZmluUWVRbng0Tm9jWDZSRHU1OGZqWEdITkRXLVdUS0o3Zk9oSE43bmdWc0JFRUJXaUtpOC1qSWo2MWxUNVhWVTh5cFUzdlJzYnJ0cUdrTnRsM3ZfVDhjZm14LVFDeTlwWC1BY29zcDRtSmpE0gHiAUFVX3lxTE8xMFVsRHF5RV9qUDd6WUhuLURVVGktVklNWnVoQTNXVWR2aXJaZnhwUHdMZHdxS1kwMnVxaEhQLUlLcnl0QktFNU55dmpjclB3VFhuVEVTQTJDTVYtVjR4bExzVTNXYk9aa0s0cU5VSWN1MGpRdWQzeTN6ZmJBSndmUkQtZGJRbXg4WkhuVmVNR2h1VjBaVGFfdFlNVzltQW5TdEEyWTdxZnFEeklOTUFHMnVMZV9nVzIzZGdSV1BMV2Q4VWdNbkJrVHM2VUlldVA2THRENTVfbFFMNUtMZ3dobkE?oc=5"
     },
     {
       "name": "UFC GYM",
       "reason": "outside Pune",
       "detail": "no Pune reference in the item",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHlRSDZOMUhYTkhoUjMwUUduN2J0NGhybGs2WUdoalhIWjFob0dpNHJCNGtsZjY4bEk2YWJVblVISHM3VEgtNDFQVGdNSlcyal93c3hjcEg5N3U0cWNiVGF6WlRRTWRHZElLbEhMVTRhVlFsNGFVQ1FMb2R0S01Gdl9lUVpqU0VsMWl0aGxweDRRSlN0YjlYME1MR05FSUw3ZTM2Ty1yUHBab1A3ZjB3YTN6a1hiSnZMRXYtMWJjUjN1S0HSAcgBQVVfeXFMTUZlMHYtNU1ZVE54SmRTR3FpX2xnTlZQRWlVbC1EVGQxNW9zTEJtNDlHNzVNS0JPQk8zcm1adHdqdUplNDJCNGlmSS1EV0ZOQUhjUXRvUC00ZnhTYkxUMGV4QkdZcmxab3JPaEhNR2FmTnYwemNoM1hjdW1xaEhoZmVuZ3RxbnVrdlJoNWhuV0lvTnlLTEZia3EwMTk3QUpfdE1oQ2VjaV9DUk9vU29WMHlHUWZRVmFTOG1pdmJMMG10Z3JQTEJMZXA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOVNIbExQa2UwcmtvY0d5X19lNGdlUGp4QVhQa3hJQmtReWFTTW1sRXFlS1JyZmdmVWtPY2RKWkpleGNBLU44MlhnRkJEVjdodUhYSzlnQnBoQnhMQXFRNW1CMXd2ajV3UWRoYzN3d29XTGZKS0hscGk4NlcwZi13bHlzZnd5aG1OU09GSkF6X3dzZWJxbk9ONGFQVFJrLTA?oc=5"
+    },
+    {
+      "name": "UFC GYM",
+      "reason": "outside Pune",
+      "detail": "no Pune reference in the item",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTDNoTlVLbFh0VjBFYkN4Nmx0aHNobm9hVEtvdnBvM2xCUWhzZi1IWlIxS2VVZHFxbWpoYUJGaGxtRGk3aE92OTIxNzJFZmpzcjBNUlZ0VDZfdmRqY0g3QUN5dnpnQnlLUmk3a19hMTRkYWk5UjFpaUo2NUFlZklFVDVrRUwyOGxEbTVxR2lfdUF3azRhc0pTNi1IcG5mR2dQajlOd05yb2VXQnp3ODhYOVJQcEtIRWVnYVVCSVlnX2xfZjdTcjBGV3dNNUc0b2NzUHF0cVg5WFk0dEww?oc=5"
     },
     {
       "name": "One held, three minors detained for firing at gym owner - The Times of",
@@ -159,123 +225,11 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcVEtMGQxelRRam1WS05wTUY4aXhRbzdWazljeGtfdE5YamlCY2dDWS1YeHNSM1F0Q1U4Q0NxVF9qeDlMY2pMNTJuMHJ3dVZHbGwwbTlDNXA1WmpRTzRPOTJKYmVPbnFRWld5S0V3Mkk1VkFFaU1HZnFRRTlPTjJRQUZidlNrOV9kdVh2eHFZV3NYSWJlRU9Day1qTHJwUWtJdGtfRFIwdHQ5Nk1NSXBXOGVuWG53Qm5EUXZnWHYwbTNPd3F50gHKAUFVX3lxTFB3ZGJLRWRjY3pVTFZlSlo0Y2Z3aE5tc2JnQWJDV0tibFV5dmdJd1ZwNkRPN3ZmU1dXNW9xWlE5MGJkYWFkdUs1N1R3Qk9RaVhCc01wTmp1YTBoN00zZjQtMkJ2dTRYU2VpbnNSX1pjSFRINFRjZ0IzbkFyUU1vWWxyczJEWGJlR3EtdHp2ajZDaUs4YUZBMjBra3BDc3FrcEpfNkNmSHM1UWhPOVpyUkRKU0U5NS00MlJpajRZeWtnekJlYWV0UnpJSFE?oc=5"
     },
     {
-      "name": "UFC GYM",
-      "reason": "outside Pune",
-      "detail": "no Pune reference in the item",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOHdqaDBtbVVTc2lWTmxac0k3d3AtUllJTHRWd25DMFhTdWtMdVQxZkRnZkdGNlVndF9qRWJnd0xsdzJvVWdqTnRUR29QRmJZb240Q3d4QXlYT1gyeHF3ZXMzbUhqdGNpQ1k1akI1cm5PSFhadmlSTU9BS2VLYlFiRzJ0Z212bEVIck52Nk9DWFdoVVNrc2R4SS04aGd3Q241a3YyUTVpUzZiRHhqMkRqWm1rdG5WUkMwR1pJT3BsRkpJaXV4dU04RkdfOF9HY0JqSzJJWG54R3lob21oMDRNSklCSkJHODFP0gHuAUFVX3lxTE9xSlRXeVdiLTZBUURLUHRSV3liTEdTRTJGVnVmUW5jNHMzSlRBcm1HWERMVDY1N0dVcE05WENlSkhXZWZuNVhtUnRuYXdLNGtFSExwWGZkblNFRHZzMXlvQks1RXNKZDFMLVYyQkxHZXZReGlkZ0Jkb25uYU1ZaUVKcGZndWdsNFN6TGhIbHVvVjkzS1BkWkF5U2xFOGN3a1pzS2N5T3h5eUkwRjdtbVNlOFR1NGoycjE2M0hpUllKLUFMN2Fjc2NvSnU1U0JFc0hmeHZIWFpNZmw4TkpyLTY3QThVWDVBUTFNLWd3R3c?oc=5"
-    },
-    {
-      "name": "UFC GYM",
-      "reason": "outside Pune",
-      "detail": "no Pune reference in the item",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkhRQUdCVzFsbEZBUGV3NlZmZnZMZDF1MXBCX3UwR2IxWTFQWmc3X09NanNxNGZtOEVfbTREd3JEZFlLaWNQbFJhNGtiTm9NSEltYjdSNXBmd1JNdFFrMGNQSDF4bG94QmRnWU1zSkJOaEM2bVdmblJrQXVUMmpGNmR0b3ZKa0xlaTFMd0RnZGtpV3FHVzdGYk9SOUI2bEU?oc=5"
-    },
-    {
-      "name": "Gym owner injured after two men riding a two-wheeler open fire in Pune",
-      "reason": "not a business event",
-      "detail": "crime or accident report",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2s0NVF5ZmJhbTBaYkdBQkRIYzRzNFJHbnBrQXNldUJuRk5fR0JDUjFLSDIxS1QtbGl6cGV4UTYtd1J2V1A4YXRQemd2U29vbkhhalc5bXdsVGEybW9XSDllcFdYdVlTOWJBTzVJeThlS2xPdzhoT0NjZ3hRSnBLd2ZybHFRQkUzbTRPZk5fdjdnM3FCT2YxbVhtNjcwYW9ud21qWTZGNUdfd3dsLTgxRDJOZXpsU1dsTlJHQXF1NHhPZS0zcWs4aktuOXhhSG1sY3REbFloS1AtUdIB3wFBVV95cUxPZ0JGWmVCb1ZSSkp5R2JTMnhnMGE1ZmU2ZUJJRFhRUWw4dVh3aldNYUVGWm1EYVdiLU0waEt2Z1N5eDJkQXF2WnhrVUJoNmY0cW5jZmpDVDA2YzNBcU9NeFA3UVJJSmVfRGJUeGhsVC00UXJEUl9USzJQVEpIbEJMVnYyZWVpbTNsUHowM0FfVG10eU5fbGp2TjNLeWxELVdnY1Q4ZnhwNFFscTFtZk0tTjRWRjZaLWRXamtmU29ZN0NaWjV5VEw4UDlfYnpXMnF1MmJsRzVhSjMyY21VOW9Z?oc=5"
-    },
-    {
-      "name": "Gym apparatus firm loses ₹50L to ‘boss scam’ - The Times of India",
-      "reason": "not a business event",
-      "detail": "crime or accident report",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQODlhRnE5VjFPeGFDd01aQTBBakpCYkhZZFh1bHp1dTlZM2hZNi1xaUFQU2N6OW8yeWVqT0dUblVrNmtWY041ZUpkSlB4N3VzWkROanVQTk9UbjhpMkxkN0Y1LUcxaHlUOHQ3RzRzMC1tcHc1SG5NTWpCQkFGTlNjNUdYVERMVXlsamx1VG1XQUxyTW9uLW8tUFdoRThhbVJjY21ZeEpZcVVURmlJOHlPeDUxa9IBuAFBVV95cUxQNUtfVVZ0enRRZ1JicEg3N3hYTDRnbjBoOElVdkl0RG1JaUJCVUdXbGpoNjRGZGlOSnNTcjVzUDNIQnVleWVpS3R2QmlFbTdYY0t2VEkwS2VOdk5qUTdWMWE1MG9fbVhJZkhyenJVT3h0VWE3Nkt6ZTM3bDVEbjBxY2RXdE9Uc085SlhBbVdiWktjdjM0d0U1VHpuQTRaamNuaHAyemtINUxPRmtBcEwtaDQxZWc2OERC?oc=5"
-    },
-    {
-      "name": "How ‘gym jihad’ added a new weight to fitness centres - The Times of I",
+      "name": "In India, climbing struggles to get above indifference - Taipei Times",
       "reason": "no event",
       "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0l1dXhIMHF3aWhocUFVZkRsZVhnWUZ1a29BODZpVjZ6dU1hUTRjc0NKLTlfSFRqclFQMjZnYm1UbEN6MDVwX21MQnE0VDhWM3VOOEVLc1d6bHV2VXl4NUQ0aFV0OXdxendwNnI0Mk1FbGJVVUJnbG8zSHI2YnYyeXNiaDF6cHRHTTJhc0hCUlpWLVZWSE83XzFiOUZ5VlJNTm4xNEFjWWFZZFhrWXVVRENSakFEc0NNd1V30gHAAUFVX3lxTE1ud1FENUJ1MVFmcVdXUFBOUUNHUVEyRjF5X1RaZi1JWV9lTFp6NzRWRGNHYkNnQXZwM2F3SjdydHJMU1RXOWFIdXNqRkNGTEE0Mll4dWQ0RFAyRkNSbWxkWlEyaWNYbEJZanpyZkZRazBwZ3otblFBUURDZjRYbVdtaWgtVV9qX2FpdGJ3dEswcDdhV2VteEtvNE1UZHVybGtKcHFrVjRBN25TQ3QxM3RUek9mcFFtaDRjTEJxRENyOQ?oc=5"
-    },
-    {
-      "name": "Mirzapur ‘gym jihad’: Gangsters Act invoked against 10 accused - The T",
-      "reason": "not a business event",
-      "detail": "crime or accident report",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOemZteFFBS2JrS2hnRWJQbzF3WDRNOVlaLWkzb3g3ODl5MkdlX0kwTTBteHpPRTRUTnZERDBPSEgtLW9VblRsRENMSVdJdVZDYWQ5ejl0Ti0zWEFFMjRSRlBtZlJaX29Dd1ZxN2l5MjIxQW9pQ3RVZ1FUbWZhWjJyNnZjS1F5VFFUTGoyeGdBN1JXN3FoejhZbGdES1FKSE5VQVZJd2dRZ0RFU1JfZjZWdWNZNjQyMDlhWTJfNkxfeHl5Y01fbDBKSTNMc2JSSHpZ0gHWAUFVX3lxTE0ydmJzQ0w0NVQtMVdKVnFnR3RlVTN6Z2xmd0UzVmlQNjJNZGpCenFnVm5yeVVhTWt4ZDdsd0FKTjlSRHBlSWJqVHNxOXZmeDNjRkNNZWduTlV1WmFjR183YmZxdEhkc0JfUVR5Z3dUVTlkWGdNMVo0UjFUemlqQ0VibVZ3U0pUa1paSjhGUXlnaS1pUDFxdDNXa2tvOGNRa1Bxa0xlODZrcnluRGZ0RVZuLV9FNXZVTjRPN2hfMldWVWhOVWF3bXQ2aE1pN2ZSRVBiVUJKdnc?oc=5"
-    },
-    {
-      "name": "Women gym",
-      "reason": "outside Pune",
-      "detail": "no Pune reference in the item",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRVNscHN3RTZVS2N6RWdjOVdBQV9Rclc1WTFzTGJOV0l1cFlVSU9RWkxHT1Z3NzZRX2ZaT2pQN0NIMkRISXRHUzlWTzlYWXJnUER6U2N1Y2hwQTUyRHgwVlBwMWhfeXNWSzg1VDdmNzUtX3FiemlwVGw4RzI5WklfUXBsdkcyU0dfN1NwYUF5UWFpclowMWRMTHl1Szl5QjJKNTk2c2lsU2hrMF93NTFxRkxUWGpubVNFTThJ0gHAAUFVX3lxTFBRaEdRV3N4cnYxZFZkb2NJRnF6eEljRGNPYTR3b2RvbGRqc05EeGN6YWlJb3lRYlZsUXYtelhYM3hOcVBGU1p6SjVoaFR3ZWJzNW5xN04yZzNJS3NRSkFvMXNtVFhfcDIzZmwwNUJnSWMxSVVrWUJBWkhidW9GWldGRm1JNnFMMHh2eUxyU2tmbDE3WUpWRE9paHZGSS1zTzZWMnlnN0RKVVZtQlJwU2JHMlJObExjdEx1cHB0Qk5YaA?oc=5"
-    },
-    {
-      "name": "Faridabad man",
-      "reason": "outside Pune",
-      "detail": "no Pune reference in the item",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPTnVPbm4zeWxDZUpSV29EWjVzTUtSeUZ1ZTFpZDE2T1RaM05TeERNeGJqbTNnX0VCRU1tbEJ6clJqaDhiRkZDUXdvTzVXXzdhX1VmS2cyZGI0dXRJX2VBM2NKT1NFUFNNenI0ZGFrMW5URkthbTgzQ2dhQl9wN0g0NV85OEJEaHlzcU9TTU94TmJyM3VIVUFWX2dzY1J5Q2VWazdKemQycERlMTk1UG05UDI4NGpRU1JIZ2p0b1hnMFNkRVRMM3EycEYtVS10MTVJbTJGSGp2R1dIVUI0WUI3STlfTHJzbE1wZnFWMGtnLTdmR0NLOFY5V1JYQk5WS1hHZ044T0x5RGktYlhTbHlYdWxNNjlUcjR6YzVMYkxYUVZ1eklha3RKU29ldXB3eVhuVHE3RdIBugJBVV95cUxNVEw3bGxRc2ZENm1GSjZtMlhncGhwSXg3VXJ4TUdfWHFWZEFNakpERlE1NlNBX3NCZk1yMkdKX0gycDVuY2ZDcXNvMklOX01PdWxYU3p2TUFwMzNSUjdfTGZqQ3JRRnJ6QXNuRmxQelNBX2tpLWJEZUhxNmx1TE5uelpwcXJCVUF2U0pkQ2dJLWx3SHluQmlpb2ljU281YVh0V29EcDhHdWxyUi1pSHFZRHRYMHB5Wk9hU1VNQzdMbnFid21YaVp0TUlIMDFEWWhYVDdBMURJWEVWSE9QZnlFRVZFRTYwS0FKa0VVS2pPNTlSZ0N3R1N0MjVXamtENlZiNGdoWVVERXA4dEdiMFJtVTd6VWtZc08tZllTa1IzT3RMQUpKczR4N29TUTQwS3dTWS01cEswYmdhUQ?oc=5"
-    },
-    {
-      "name": "Gyms, trainers offer discounts for all to help meet fitness resolution",
-      "reason": "no event",
-      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
-      "source": "timesofindia.indiatimes.com",
-      "url": "https://timesofindia.indiatimes.com/city/pune/gyms-in-pune-offer-discounts-on-annual-memberships-to-help-meet-fitness-resolutions/articleshow/106464512.cms"
-    },
-    {
-      "name": "Wanowrie welcomes Pune new 24-hour fitness facility",
-      "reason": "could not identify the business",
-      "detail": "no readable business name in the headline",
-      "source": "msn.com",
-      "url": "https://www.msn.com/en-in/health/fitness-and-exercise/wanowrie-welcomes-pune-s-new-24-hour-fitness-facility/ar-AA2gcogy"
-    },
-    {
-      "name": "Roadside gym built by damaging footpath opposite PMC-run facility",
-      "reason": "no event",
-      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
-      "source": "timesofindia.indiatimes.com",
-      "url": "https://timesofindia.indiatimes.com/city/pune/roadside-gym-built-by-damaging-footpath-opposite-pmc-run-facility-pune/articleshow/106364465.cms"
-    },
-    {
-      "name": "UFC GYM",
-      "reason": "outside Pune",
-      "detail": "no Pune reference in the item",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMmpHZzFzdDRtSndhaGoyUTRvV1E5eWVRLXBmTjh3bFFmTHdaemptcXR3Qm81dk43LVpvWUJEd2tqMF9jYnRmM3I2aTBsQTh6WUY0SzQzOXd1eGp3VnZDVnl4eVV4LUZMLU4xMnhYcmRGUHhjUTR1djkxTjlJaFExcUFhektIMGpDeUlTenIyNVl6M3p2TlFxZ3ZEd0VUdkR6NG9reVdBLW0yamMwSVMxbjV4QWh1Y0lJdUs1QWtxQzFSemk2amd4YVVoMERpa3ExWkhnYlh3?oc=5"
-    },
-    {
-      "name": "Pune newest cocktail bar brings a bit of Hong Kong to Baner - Condé Na",
-      "reason": "no event",
-      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51bDJUZ1lwZ3ZwNkIwSjNGWE1Nb3dRWFhkcjFxWjQ4dHVBYUlZNlhQbElFdE10Z2NWTG42elE4ZWZ6TmRzMF9IZFVVQXBjSTIzTFJyVmtqVnpDdlFaVTZMdW1LbHdiUlU?oc=5"
-    },
-    {
-      "name": "'Islam-friendly' gym in Kerala faces massive backlash online, owner cl",
-      "reason": "no event",
-      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZ2hOcWVFSHZSNnhOMVE0Y2hVVkJjUGowMWtxTGltbGtlSW1uMEdoMnZhY1F1X0ZMNDlHU0ZGdU1mQjBXYnRwRFl5WTQwbG0ySGJ5a1RPVjhMMWxianBhUGF0N0tvTndzbzRteEdmQWFFb1FBX2c2Q0hOaWQxM3B3RDM4MFNpUnllMVpJOHpZLXozalZMMU94QXZhQnpZWTVxb2NaMW5GNjduWFJ6cHptWUFwcERBbVlXaU9YdTVnT1NlMlhLSmdXWFlWazV4ZkoweFljbVZIRUlPem1DV3BRNDhObkg1MDk2UXhJdUIzOG1YQdIB9wFBVV95cUxQNWZlbUpwSk94YW5ETFRsamtkNENpbU80cl9Hc0wwdWEzczgya1dLaHJ4STdhTFZWako0aHhJNnFrMDAyeG9lTU9VWk5ZRGRxS2s5dE85dnZaVjRJME8ydkszMWtDVUZHdkh3MjFZVngyQ3dfNUNSMW9lMFVCRnk0eEw0SWxqZGJTX3pZMHJ5UVRUazdJYUFuNkxOclczOExEY2R3OUZmblJsUGdGTjhnYmVHUGU3N1U3TVNTdE1pR0FmQlZxUlo2cC1FTFhPT1QtRlNIc0hDMHBpMEFpOU5QbXR3UldhX2liUVI0SWxqSFFGUElwS1dv?oc=5"
-    },
-    {
-      "name": "Jemimah gym statement - Rediff",
-      "reason": "no event",
-      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU0NLSHBwYXVtdVEtbHBVSnQ2RUREei0yRHdZM01OX2E1UGtnWW5UVzJIWVdrVUFkNGFBeWs0YTlrWmxoUUdTYXpXR0wyV2JQWlFuTkllZEdjaHRIdWUwa0N0WVQ2eGJJVVpkSG4xcVRxbnA3ZkRhbXVWZEtta0JHWlhqaGxoblgtY1NaUWJqd191Nm9yazg0S01XQWR5a0FmX1dDdWFkbnRhUQ?oc=5"
-    },
-    {
-      "name": "Not the gym, this new health community is a WhatsApp group - The Times",
-      "reason": "no event",
-      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOS1JwaGtCaW5LZkV5dV9tS0JDM0tXSmIzNHNwZF9zTGthb0N4UTIxbUJVOXlIQy1nc1B1am5Gd0hteThzcHBHUmRNYmVZazNmMXMwa3N4QjdjTzliTVczVmRFUWhvZmFUYW1HUlY3WUNsd284V2Nlak9TV0hOcDUzR3FkRGowT1V1WnNlUG1fVnRjLTFTVXJ4c3RLUHdCSzZzY1I5UktjZnJtcnFXZmNIWUYwbGRoWXRFaXhTVkZtTndETXRLZjdWaElYampOUkVlVVhyRVl3blF1Rld1R2xoVFU5WlZLSHJtUHFhRkNzN2pXWUVOUVA0ZDhJcTgxWTRjaUpRbnc4Q0dTS2U5VU9JdDhVdzB4MGNjNDRKSGpjTlllZUZwenlFR2tNbEZoM3U2M1JkRm5TdXJBeWlFdTV0S0R6VWxGU1pVRmpDd09VOG9UbFNNLTJZ0gHcAkFVX3lxTE5XRWtpTFFMSlRCZ05XOXR4WllhMlFOOTcyWndNM1V2dXJNVVJmenBGUk9fOXhkUXpBLUU4VnZzT3gyTjZkM2t5X0w5YkRQZWJaYUh6alM0SkRtel9CdWUyZUIyTUtNWERFamh1V0dCSW85Vy1BaWpxMTQzdGlDSHFlZi12SzhmZEFrclhDV01OUEpXdmlmWWFKY2hWRWVfb3ZaeG43VjZ5TFhQU1BzNTlNR1JYeGE5MXRqMjdBRjVFOEM1X1lQY081clFleXZIUW8tbEl3X21oVHJMVzJocV9SRmpzSnAzanlvSElhbTlhVmEyc2pEVkVWUkpiRmxCN0g5R1c3TW16RmxQWVlpUDhsSVRhVTB6R2FCYnpOU09vQXVXei1GMEFwZHBDeTJnZkN3bmFaM2JCUW1ZU09IeDFDUzh6eFdCSWk1ajZ6WmFzSUJ0UFhoNkpqcnR0Mg?oc=5"
-    },
-    {
-      "name": "Stamvia",
-      "reason": "outside Pune",
-      "detail": "no Pune reference in the item",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfaTBXQ1YxdkcxRk5vNDIxemd5Mm9XM1lORFRIUkpLX1hPWTBWTkZiTWlkTUs3YkZ5SmdObXBwN01IWVpLTG8yYmgwVmhrQVVMUGxVeXpySkJmOHJ3OHloYmx5WnJnQkp5Y1E?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fTHBiUkxzd0JwVWRQVXhPV1NKeWlzN0FrNkQ4SUpVbEF4NnZNdG1PSmJPdXlsZFFUTHktaV9UYVVYVzBWSU1iSWRTaHE1RTlNdXlSV3NtUFJISXFIWm9Fa0xiNFF5c0d3NFVhWDdHdUktdGhkT2s3Rg?oc=5"
     },
     {
       "name": "Pune makes room for round-the-clock gyms - The Times of India",
@@ -285,25 +239,74 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZU5lRkNrN2sxdnh3bWtkTDBFTEtCaVVQOWh2dXJEWkFZYTlsdk9mYUxydjREcEp4Rmg0U3lRbWp4Q3lRXzI4SENzd2VKYzhuaVhQZjAzcnVVR1Z0STlFVEhjbmFFM1RrRi11WHBxeW5aYXV4VWE4UXJta1JsWjdEMnpVazBWczZlYm5ZNmlrcVV2QW4yY0dJTlFJdXZQN2s0V0hHVkRrUkdKRlUtaURVOTRn0gG3AUFVX3lxTE1sUE9MRlNaR2kyaUFHQlEweUtVNWNKenJnMVBQbEtPNkVBZGlwZF8zblI5VGJLZUVHX09qbm02OF9TQVVXRWFheHp1cDByVFVSMGY4allzSUlKdGt0TllwS2NlWnlxLUxXejFVZWZFdjFsZjRiMzZHeWRfNE1zWDhfY2o5aE52aWpScWVjeFlEVjdxWmFLUjVXSVNBTi1wR3gtOHNqTDhQenV4V3ktVEFrZVpwY1g1cw?oc=5"
     },
     {
-      "name": "Paranjape Schemes launches Promenade Residences in Pune - Construction",
-      "reason": "not a fitness business",
-      "detail": "no gym or fitness language in the item",
+      "name": "Gym owner injured after two men riding a two-wheeler open fire in Pune",
+      "reason": "not a business event",
+      "detail": "crime or accident report",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaFRMUTdHNVRzMExzVXV5VnIyOU9kaDBPSnhNM2VjTU9MbTdfV2FfaTFWUUR3UUE2Q1UxcHlkTDBjSElBVy1EX3VpeUF2bDl5N3l4dFpvdW9SNDVLdlRtYkNldU9QNFJfX3NTM3FDNFo2N2tYRkZLWG9teDJscnRyTWhDN0pYS0ptcXJCSFUxZUJLRjNjdU83dWZxRVY3V2tzZElqVg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2s0NVF5ZmJhbTBaYkdBQkRIYzRzNFJHbnBrQXNldUJuRk5fR0JDUjFLSDIxS1QtbGl6cGV4UTYtd1J2V1A4YXRQemd2U29vbkhhalc5bXdsVGEybW9XSDllcFdYdVlTOWJBTzVJeThlS2xPdzhoT0NjZ3hRSnBLd2ZybHFRQkUzbTRPZk5fdjdnM3FCT2YxbVhtNjcwYW9ud21qWTZGNUdfd3dsLTgxRDJOZXpsU1dsTlJHQXF1NHhPZS0zcWs4aktuOXhhSG1sY3REbFloS1AtUdIB3wFBVV95cUxPZ0JGWmVCb1ZSSkp5R2JTMnhnMGE1ZmU2ZUJJRFhRUWw4dVh3aldNYUVGWm1EYVdiLU0waEt2Z1N5eDJkQXF2WnhrVUJoNmY0cW5jZmpDVDA2YzNBcU9NeFA3UVJJSmVfRGJUeGhsVC00UXJEUl9USzJQVEpIbEJMVnYyZWVpbTNsUHowM0FfVG10eU5fbGp2TjNLeWxELVdnY1Q4ZnhwNFFscTFtZk0tTjRWRjZaLWRXamtmU29ZN0NaWjV5VEw4UDlfYnpXMnF1MmJsRzVhSjMyY21VOW9Z?oc=5"
     },
     {
-      "name": "Shapoorji Pallonji Real Estate Bets Big on Pune, Launches Third Reside",
-      "reason": "not a fitness business",
-      "detail": "no gym or fitness language in the item",
+      "name": "3 juveniles among 4 detained for firing, machete attack on gym owner |",
+      "reason": "no event",
+      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa3RLYi1YYURVY3JYbDZDdy1YN2JhSUw4b0hSUFB6RndoSW9NWU5QX1oyV3Z1STBtYmhrNlVIUjlvVk9jN0gzbWoya1I2QzZkS2NLc3hFZHQ0ZU9zN2ZRdjRBazJ6T0k2VVRfUWE0T0hTMURyT3FZaVlnRHlCOTd5RXFSMjBHd2RPVm9kQU5QZTQ1OTR5U3N0UEpiYmtOcVd2bVNTY0FqcVk5ZmNnbS1LTGpWN3hNOUk5ODlvaXJCVmxQMjF1YkwzTmxmUzRjaFnSAdQBQVVfeXFMT2p4Z1N1VEQwTGs0dWdVaktLekRXWUY0Uy1hNk1QWTlzTnRsaVFLb0dqVW1SMmhFTHNxOWN0UTRyMzRCNnQ4VlhXbXNYanhaWHRwcXRzd1lmZXk4U1dLM2NMVVFuWmR6c2UwNVBKQ1pDLWFTSWdnN2JKRDBPeFB4elplNjJmZ3NaRWtRRVNvek13bmtXYVJUWHZST2dkWkZzaVB6blN1dG9ZWDFRS2RxalFmcWdNRU5KeXNNZmtLSHk4bDZyUWdmek9NclRaLUF0U2pnV3A?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQazVUSFJiMUNoVUM0amlyU3VvbVI5UkY0YmZydk1ITmRCWW5tX3VvYVRtNG9ZQzM1X1ZTbHhYc1gtX3h0aVZwQWgzNVJ5ZTNsd2FyMHBnSFp0S3hEZDR4SGgzS3J6Wk82M3hrMTZQN0p2MHJZNkE1NzRqX3hjSk1jakZabzd6clF0QV9hdWRsek5yZjVCOEdnZ0J3SjJzLU9aeG9UaTR5Z0kxdmN0MklXQkVWV3VFaUl1cHVQc2g3d29rd2trMzBQR2t2YXg5MFB5WWfSAdcBQVVfeXFMTmo4bVg5dHd2YmhYQWVwTzFGZ2ZLN01VN3RJMFVCMGNKVFBYczY3dWkxY3lSeldCMDV2N2N0bnY4TTJ5NHd3X2N2MkdBb2gtNGFGVlVvYW42UG1QUmVvc1l4UkxPajJnRTFFcDBlSVk5LTdZbWNWVnJMU1lHT2kxLTF5LTBYT09wdDRKdE9Kb3hPM1U5YTFqMVhyQXgxcTNQZGRwdW9qMEFXN2JXdktLX0dHdDg1S19nWTJVQi14eFRPUjlIOV9qVnh3M0dJdzBZdkhJVWhERTg?oc=5"
     },
     {
-      "name": "EBG Group, Universal Fitness Plan To Launch Premium Fitness Centres - ",
-      "reason": "could not identify the business",
-      "detail": "no readable business name in the headline",
+      "name": "DUK Gym Trainer",
+      "reason": "outside Pune",
+      "detail": "no Pune reference in the item",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVkxQS0zMzFGdjhSRFRSYk16XzU5M3Q5T3NncGt1NW5iWUpNMVFMQnBZb2FxcENKWkc1aDc5cG5Gb3YxTVpFbmJuVGZ1YTl0UUR0aTBoS3VEeFhRbkZQdVFNejdrYTA2WlE5V2NfV0FCbjZSV0l4UGVJV2l5dURaTlRRUG90MU82WFAxTmtmR2FIYXpJV0tnMDR2RnVaRF9FM3dQakRXVF9uOUotUXNZaWQwcmZhOWZDODJjZU9YSmJPRUHSAcgBQVVfeXFMUGxXWTVkVTlHaXNNNEltZ1U5bENzNmtXNTVvRnlrREtURGp0NkE3dFFkOWppN3lRNlVxcE9naWNxUUtBellzLWNFMF9YU0dZRGFnVEllMHN4X0d1ejVieXdRX2tVX2tsbm5EM1RUVlBBTGFyTThrYUwzWWUtQXdGUGN0ZHhpcG90TU5fSmFRaVlTVWFiMEs0MzBYZmZ5U0FhN3NXcGIyeVdBajBCZ2xmdGU0bnpFY3FVbGpOaFBrZWotVkhHR1ZobTY?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTDhYMFNqaXBvMkpSTFdrbVNZQTRRNnlJZDdHWGpNeS1yVVpUalI5TVZoM1Ftem1PZm5FSUQ4aWdka1dQTTk0ZmpHcXVqaGZlYzRmeUlyN19BalM2Z25LS240WWxuZGF4U3FTSDF6RGR3ZGl3T1h0SHZxdXRoX1ZHVWpPaDNBTGcwWm1fUHpOa1ZEWl9ucmJ0TQ?oc=5"
+    },
+    {
+      "name": "'She won't skip the gym': Pune man shares his 61-year-old mother inspi",
+      "reason": "no event",
+      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRmR3Sm0xUkpHUDJrS3AxbmhjREFUTjY5RlpmRVNmcXZ2RFBwckJFQ3Uzd2J5dERWbWxqVEVEQWFaUEJzR1loTG9LV3RFTlktUlpuc1JQRW03aHBzMGhTN3BzOUpyR0ZrSmF5NTB5eGkxOEE2V1B2Rjc2b1FJeGJBSVhNdDBnQXI3RGlwajE5MDBTUnpuX0gzM1dvZzN3NFNreFkxUjJGQ0ltTF9YNEtqMmN3c1ZLbC1zTzZYdFJ5em14VkwtVWpmU0U5Q3YyOXRwa2gwTU5IN184bVdtSWpvdElnMm9sSkJvWG5QZTY2b9IB9AFBVV95cUxPT2xtY21tdEVRazUxdnNMbjVYTWdSc3lLdGFseDlKWjI0Zjl2UkpkWlU4ZkdMRWFxZWJWa3BLRE94eFE2bF92SlhQSFQ4Rm42OHdsZ2NnXzRjZ3c0WWM5b2VmZ1hrNF9fNExaRGVXSk1Qdkppb25IVWJWZUwzeENLRG1nNWs4VmNlVU9fSnZwSkJLWER0T3JqSXdlNksxWjVPLVNvUlpFMkVrN2NoMGxYVXBOT0xiOW12Wkx4eGRKV0ZGNFczVzhRVXhCdWhVTkRoU2NoUnREQzZfeUtLYjdHcWVyRTluUHBiVTE1UEk1OVplZVhh?oc=5"
+    },
+    {
+      "name": "Pune woman, 61, loses 18 kg and beats pre-diabetes in a year, son says",
+      "reason": "no event",
+      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSm9uZlRuSDhIYXhWWHBMWHYzNzhQVGVNY1NmMEE1YWNlRDJCcGUzZFc0ZG5DVnBCdG80bFdOYkNVQVkzbmhTMW8zWHFacW9BVDVRdTRLTVNhaFc5Q3NoelJNZVpxOEJPZTRqUUJmcFNYdFNoTEcwRjdUN21UZnZvOG9GVFc4RUp3cTM1YzhuaDlvSHpWWFBQdHljdHpUdTU2QzFBMFJyMWYtcVhHcllzYVhvcnViRUwxeW5ZamIzc1pjUXVEVWIxQmxCbVVPT1RYY0RCNFE0OHF2dENwX1hkR0FnVHRMZzVE0gHuAUFVX3lxTE9KV1ZHZEp3ZDhwUDVXbmt1bXVNMlVCNGQzSTZkd2NPRmRfdDdtbVJsQng5ZnhyLVZlRDdUeTNRRzdiYkZsNUpaVDhDeGx2MVEyWTc2MmdSaGw1VWl4UmhhaUF4am9fbTk4S1ZWNC11aVZQaUFpRll5M3ZYQUtVRElWTktBcUZZQ25OVm43T0tybFItVjFvRXBhZkp5aHp6ZkpkRm1fS1NEVHE1MUZPSDdUTHBkS2x4bTNVTTBmT2RlelRoa2JoSnNsLVRmNlNqd0s4VWU0ZnAwMkFYNFVwRzFNUy1rMnZITmg5SEdJQXc?oc=5"
+    },
+    {
+      "name": "\"Gym First\": 61-Year-Old Pune Woman Fitness Dedication Goes Viral - ND",
+      "reason": "no event",
+      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcV9PTVR0dXg0bEVfdXJ5ZEdJQmctSmpNc3pHTE9iWGRFbWkwZldxLXp0U0wzc0lFRkdWNEcyU041cGVRWTdFdm5fTkpwc1dONEtrdjB5dlc0SjBhZ2dzRWV4emN6ZGdhNVJVWEU2aVFLMkVKM29yZjVTM1piaXgwa1lneHpXS255dGtZRy1VWWpkTDl1MXF0czRJTk8telJGRXpv0gGrAUFVX3lxTFBCSFFnY3dFdWFWWjFMWldZeDFqUDhmZF94N0xXU2d1SGt3QTY0SmtaQ1NwMHB3UllMVElJR2VGMGFfSHp1LWZYMVBGNmM4ZDR6OVJBVlY1RzExUEd4Vk9RSm9oMjhTX1FVZHQ1ZlpmbHVScDFTM0hoRzdCb2doUWJpZnByRDF3bUFpa1dsX0xrT2dpdDJMU0tydDk4QWtYRnVlUEprVmtYeE1OVQ?oc=5"
+    },
+    {
+      "name": "‘Some milestones are worth far more than numbers’: Pune CEO celebrates",
+      "reason": "no event",
+      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQMXNfc1BCV0pHQVZvVm5SZjBDVnk2SWVORTBvUW1jS2prVHVDZlVqakZ4cXdTdGZMZEFDSGdOdUxEamtwRmUzWS1oSTZDMFhQUW9fNmhZSWwwcjNhRTVPeTlrYmRwemVqVzFFVi01LTU2VmFLcmxBMFRVeVRSYTBtZEQ5LVVvZjRKSEwwZThlVU1XMndJd2tNbXpGR2hEYnNndnJ3STlMemRPakRkXzNOMEtzamJ3STliNzQ5RUtQeTUtWExTbTVOZGEtdlk3TXByaTdYal9obk0xNE1DSnhZeHY2elNMS2RzSFJvaXZDamtlM3dkcDFhZldZV0pMNHpCSHpaV0gyVGpDTkRsWVVwYjZpQUxBRmVnX0pjS0g4cXllRm1EbENVRE930gGvAkFVX3lxTE82ZGdQb0dtWXdMTTBVeGliU0Q3cGR1UDA2SG1NQWQ1dUJBSnZteThNQllsVXZpYnN1SkJnN2lpa2c2RFU0MUJPVmFRTnJnVHd2X2xIVTZudHZ4YWxobWV5RFBIMEhZUjAtNlJUeGF6M015b0xLUFZxbWc1WVBIVkpldXBkdjJjZWRuQ09MMmZTLUNRQk1ubVJheVM5UjdCaHlBZGFSa19MdDBTOXI1akczcGt4QjB5VWZSZnh4dG53eWNOZWdtWjFDNUU2R0lHS3hUS2g4RXZQbGQ0Z3FvN1ZlRGY5VlNBZXpQNkp6QUJuTjFfYWdHVWRlYjJEUnRBNmllM2gwWFRYbE1BdGRxVTVtaDU0ZDNKOTRIbFlYQ3dVUFBjamZ3MS1XY1pFcUtUcw?oc=5"
+    },
+    {
+      "name": "UFC GYM",
+      "reason": "outside Pune",
+      "detail": "no Pune reference in the item",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHlRSDZOMUhYTkhoUjMwUUduN2J0NGhybGs2WUdoalhIWjFob0dpNHJCNGtsZjY4bEk2YWJVblVISHM3VEgtNDFQVGdNSlcyal93c3hjcEg5N3U0cWNiVGF6WlRRTWRHZElLbEhMVTRhVlFsNGFVQ1FMb2R0S01Gdl9lUVpqU0VsMWl0aGxweDRRSlN0YjlYME1MR05FSUw3ZTM2Ty1yUHBab1A3ZjB3YTN6a1hiSnZMRXYtMWJjUjN1S0HSAcgBQVVfeXFMTUZlMHYtNU1ZVE54SmRTR3FpX2xnTlZQRWlVbC1EVGQxNW9zTEJtNDlHNzVNS0JPQk8zcm1adHdqdUplNDJCNGlmSS1EV0ZOQUhjUXRvUC00ZnhTYkxUMGV4QkdZcmxab3JPaEhNR2FmTnYwemNoM1hjdW1xaEhoZmVuZ3RxbnVrdlJoNWhuV0lvTnlLTEZia3EwMTk3QUpfdE1oQ2VjaV9DUk9vU29WMHlHUWZRVmFTOG1pdmJMMG10Z3JQTEJMZXA?oc=5"
+    },
+    {
+      "name": "Pune newest cocktail bar brings a bit of Hong Kong to Baner - Condé Na",
+      "reason": "no event",
+      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51bDJUZ1lwZ3ZwNkIwSjNGWE1Nb3dRWFhkcjFxWjQ4dHVBYUlZNlhQbElFdE10Z2NWTG42elE4ZWZ6TmRzMF9IZFVVQXBjSTIzTFJyVmtqVnpDdlFaVTZMdW1LbHdiUlU?oc=5"
+    },
+    {
+      "name": "Gym to Jihad: Over 22 cases since 2019 expose how fitness centres beca",
+      "reason": "no event",
+      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMndBYXd5Z0pHYjR0WjVtdVA3QkY2LTNEUDR5OU1SRVhjVTNRdmFwbWZzN0VjTERsaWYyajV2cmxrMWxrUUIxakRmR1NwSlp3SVBzemg3NTE2RVhPZEYxVGpQQlVsYlVhUDNiR190cjNaNUhGOUVqYzNxT2J5SHliWkREM1RJRkYtWGsyVHhuc09nTm40WTRNVEp6S3ZWZDlaMmFDZ2ZBVEdoUDVNVVU3SXVVUU5xNjhmWkxnQ3dwdGxUOVlZQk9pT1Y0c0NwbmFyNF9MSGZ4SlFiTmJXeERFM1QzS2lZLWs1WG9QemdqQ2VkVXVqdGfSAfsBQVVfeXFMTXFySFFvUHJqbEh2Yjd2THBVUFFSa2JnQXk0WEtIZ0pmZHFLRU1vdldkLURzWkRnVFk2U1A5U0ZLSUNHV0hUQjZhb3hCQUZDWV9oNUh4cmhKTUNtampuM2xRMmhlaFgxc0ZySjNIVm1idEowc2RPY1RuNG9FSnVqcUZCVW5xT2hYRHctZXp0RzFrdU5kaGdoV19qNGVhcnc2VXhfX2JnQjMzeDNVc1JaazBaNlFlQ2U2enJZNTJVcnRfS2prZXhza3JVRTZDTEZrc3BWZE02MUxrZlBoRzZzOWVuN1NUMnNPM1VuVVhCbDFfOHpXTDRUYnlfZUk?oc=5"
     },
     {
       "name": "Yasmin Karachiwala Brings Her Signature Fitness Experience to Pune - A",
@@ -313,11 +316,11 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZS1tVjdZMW9iOHZCWExkck80SU01RWcxZTc3YlA1N0JXbk1kXzFINE9MUmR5VG1BZXpJU2FFN0pwdlNORndITmV6akdDQk9PNWhsdUJQSTZ1MEVFQ1RYSm4xZGp3Yjh4dU5fdXp2RkUtREpnYjFGZGcyTXFTbjhPazJ3bk9ZQkpsblZwTnh0czVLZ0d3RVdZRmZJRy1uS1VuOEZmV1lIV3F2ckY4TUhsaENVajVOcjhP?oc=5"
     },
     {
-      "name": "Shapoorji Pallonji launches 25 acres residential community in Pune - C",
+      "name": "Paranjape Schemes launches Promenade Residences in Pune - Construction",
       "reason": "not a fitness business",
       "detail": "no gym or fitness language in the item",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOekVOVDkxTVFUTXRxT055NDRZRXlSbTZTbDVwUmtWNWs1ZnNxODZreXAwN0Y4V0ZnYnJuWDM0YVNKWGtTaWlEY3ZMODhpOV9Jc0pSemZCNng1LTlUWFp6RW00Q0NXRXc5SmVVQUN3a2ZFc3dUM0lMQXA0X1J5cmFvWHRHSVdrRERsU3dQYUMyTG9xYlRCOG1vRnZQUFJiUTNvWlQzdHd2WjliSjltd0E?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaFRMUTdHNVRzMExzVXV5VnIyOU9kaDBPSnhNM2VjTU9MbTdfV2FfaTFWUUR3UUE2Q1UxcHlkTDBjSElBVy1EX3VpeUF2bDl5N3l4dFpvdW9SNDVLdlRtYkNldU9QNFJfX3NTM3FDNFo2N2tYRkZLWG9teDJscnRyTWhDN0pYS0ptcXJCSFUxZUJLRjNjdU83dWZxRVY3V2tzZElqVg?oc=5"
     },
     {
       "name": "From pubs to pavements, Pune city makes fitness more accessible - The ",
@@ -327,60 +330,102 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSldZeXMzamRlYmNxNXNyOFZONzN0MnhoWG1DeWc0VUZZYzFLdG5ZeEVlU3FHQjRpQWlwY2lDdHVscFFDWi1uaG5LTlFGaFJXYXo5akh1UWhfMzdGR244X3AzOGhGVnl6MWRCa1JFLW41OW0yOHRQN0M4eTVJMGpPRG9nVWVXbDY2eFlWWUl1ZnlfMGQxRFcyS2Z2ZEh5empoRVZjTUxNRFlseWhZUWhEWHNhbnprNzRFR2VkdFpHNUt2UHZpOE1SeGp2LUE4OWPSAdQBQVVfeXFMTmRxSjNnd2s1bHpBY2dJYzN3YnlkWW83LUhzRXJDZzBWemtBbGVpSVVxZUFycDEwYWRmb0dKMjlxNHF5Q2dIQ290UHQ5eVRISDRva205YWNTekpjVFdBX1JudDktandkb09wOUhBdFRFSXZvaTR6SDRNbjNQTVJOb0dMdzFJNVRwX3pvY0ZDdVdGbmd3MnNxbi1EcmltTVpiUU5qVnNDa0dPZ0J1LXlXSkk5bVhPQ0UxZFhJOUJPSEV3WTJ0NmpQSmtybG82T25iMTl2Unk?oc=5"
     },
     {
-      "name": "Residents swap morning runs for indoor workouts as AQI worsens - The T",
-      "reason": "no event",
-      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbi1pWEU0ejUxTllrWHFnZ2hZRFFWLVRMMzBHN25vejg3QlhSN2ZVSkkwQ0FmRVl3aGhDZnRnWXB6X1lHVzM0ZHViRkl5bHYybTBKR1B5Y3RzcFVHeEMtU0lxVUpXY1l2eV9fa0J4TkJTRDlDYVhsY2Z1ZzZWcmdSTndNVnN5Q290OHYtV0s3T245N28tNl9ic1h3YnB0VktaYjFlaXR3Q3lydDRMSmZSX1pMUDdwX0k5Q3hqb05nT1N0OTBWaVplVkRqWGw2d0HSAdQBQVVfeXFMTWI0Nkw5eUxnYU9EWE5KMVl4cVBFM0tpcDFqc0JKTXVGZkpJN1lWcHdhemFXR1lJcmI1ZGhKMkFQTzFSSDE5b2MxTXN1bHdNSm1PM3dyeDhkX2lJNmc4YjNqYmhSUDV1N09FbnYzVE80LTkxQ3BaSWxXck1qOEVtUldzYTFTbFZHS3RSeXhtOXY0dFp1YTRiSTI0ZFE5Q1loTHNxOGJDc2wzazdTaE0zNncwMVF1bWpTNTI4YW5XeGR0ZUhPZ29sUTZCd1pEMEg0OTJVWUQ?oc=5"
-    },
-    {
-      "name": "EXCLUSIVE: Women Gym Built Under Smart City Mission In Pune Baner Hand",
-      "reason": "no event",
-      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
-      "source": "freepressjournal.in",
-      "url": "https://www.freepressjournal.in/pune/exclusive-womens-gym-built-under-smart-city-mission-in-punes-baner-handed-over-to-private-company-residents-slam-pmc-photos"
-    },
-    {
-      "name": "Indo-Asian News Service - IANS",
-      "reason": "no event",
-      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV2ZiZEFGOVl3dHNQd1ltVjFHaXVVZHVEdkExQllQc0hvdTV0YXBKY1dvUGUtM3hMelJTenBTTWlkTktFN015a1pUbHR3OVRKaVM0LVc4THNkOUxoWjhwdTQ1NF9YZUVFU1V2UWN6a2dhdFhLeGdoaklEeG0ya19MZ0d1M0Y0b2FkbV9jSXBhbkdJUHd0UVRFcmZGa1hGX0t1S1gtVzBWcUVQZFpLdndRNUp5a3ZuWFNHOEN6X2ZMUGd1ek14SjRuaWdvbTN3V3pDWm9R?oc=5"
-    },
-    {
       "name": "Shapoorji Pallonji Real Estate Bets Big on Pune, Launches Third Reside",
       "reason": "not a fitness business",
       "detail": "no gym or fitness language in the item",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZGNER3NmQXpaWHFsZ1E1eHNwNVJFd3RuY0Q5Nlp2Sk1JR0N1c01sYmotdWxGTTFlYkloWHVycU83Q1BYejljenQ4NlNCNUprbDVVZHFpdGtadlR2NzRHbTNZNTVzNUw3YUpFTUQ0WUtkUlFTaHNGZk5nYzhWbmxLT3VxNGJMLWJmNGtGX3NDWjk3UXZIOFFjRllvRjNiX3h6bkx3V0xTbmhzUXZaNjZRb3B5LXJUTTVnZTBhQ0VUR1lEVGZrcWRfSEtsdkZiVTdWRGpwUnNoM19WTG_SAeABQVVfeXFMUF9EN3RCdENvczRIQWxCNU1xTDhpNEVpSThWTDBqMFh4RkVIekVKbk03YnQ0QUZuWlZTX29ZbGRrd1VuWkk3cXFqT281Mngyc3ZUbElDaElGVUdUR3ROako0RGp3TEhEQlhDSzVUc3RhWFBlRTJUZ0hkbk9HMElVNmhsakZaUFRCVVFicjlxUkEyVmdLLUZseUw5WGcweHczNGdqQTRoU0Z2Y2lDTEpLWF9uSlJseW5fY2Nwb2RHQUVncU5NS1owTFNKZEdwUkoyZDdmYmYwNTcwcGQ5LWdDT0o?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQT1MzWE9PSnNwLUVjemhpVzRmSVI4UHZsWGxoc0EyaTI4VzVJT2NuT1RuS1c3V0lSOTlIQ0RlcXVaekVwMEtpMWJycGdmdlVIbm1CU3lybUVqQVpiaEhRQll1RE9EWlBvM0ZrV3J6R09EOU9Gbm9yYUhNNlpVS2dOcGlkSjNFSnFHUXVXMENMcjh3OVVvOC1sSDhaSDUxMURRdGZ6Z01fQUphQ1phYUVCSjFvT3ZBeE5OamFTVzRrMGg4eXN5a0JGazRLeWdrZkZ2N0hhLTZrSHB6QVIyTHNjRjhGQ1pHeHlMc1Awa2FTcEN6VlUyLVdWWF9uMlc0b2hGcGpTMEIxQdIBjAJBVV95cUxOS1o2bldqcHA5TmRKRWlLbERabWFNN3I2WUlXT2MyWDYwN21TcFJLWlRwbnpWTlRveGdyQkdwbHlZdDhsUlVMb0g5SkI3TENseVhlczZPZjRmLUYwendoT3R6TTNDc0JkeEs4cnZpajJkbHFQS3FfQlc4NkhudkRfbTF3RVB1S2trTlNxYW1qcGFKeWdxZ2JqaldCSVl2RXlIaDBNNjZrRWRTdm5QNUJDQV9ReG9BbE5Qb0ZnTXhfTDlZaXhaUC1VMU11QXB4eFQ0eEUza0JhVEMtYS1ZbG5HNHNmZ2tuWmNwbk9fMjMwczRKQmNYNmRlTnItQzZodzIxaEQtV3FjbkVmcjdq?oc=5"
     },
     {
-      "name": "Pune Ganesh procession traffic: Check full list of closed roads, parki",
-      "reason": "no event",
-      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUFBZcVVIWXdtSDNlcjhKd1JBX1JiblhjRWFJX1dvbGtJY0MxWm1NZmRSOHRtU1UtclVYWjREQXBtTXNJQUVja3MtNnlOT1RiaXdKS3RJdFM5QWx6djVXbmlXODh4aEluSEFvd2JvcGlWd2tqTmtKSDZaRW5Iemk4UUJIZUtJSzZURjZWbG1WaFNiSjVRQ0tQWHJkR016WTBQa21OclZscmYtSXloVFhuWFlvODRuWlVCV1JzMzVB0gHEAUFVX3lxTE51bzNMakdEUWpoT3BVdVpCN0J4ZURoOHBlWUdfbzhyd3loamd0TEhadkk4eHFjRTNnXzltOXc4b1lTT3J3bGFzQUROdC1tWkZ4ZFIweWp0UlRYeENLdzZYb0s0Z0xBSFU4U3RZTURhYmJVQ21jVXlrU0tHTE9NRmxDU180aHY5LVdQOFdUWDk3NF95dzB4WHk1ZWstWkpFTHQtTEYtNXJFRmdLUklsMFo4ZXRIZnpycW0yQ3JLSkhsU2wzbGM?oc=5"
-    },
-    {
-      "name": "Gera Avive Towers",
-      "reason": "outside Pune",
-      "detail": "no Pune reference in the item",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQY1NrZnEybUZsSWZmQTdURFBMa3puTkFTV1Izcno4X2lqdUxaQ1VZVUJ5UFhTQzcyQVFpVFJBblczMjRJX0RudWYwa1p5UlJIajlIZ2JaOThCVEhKb0gtMnVXX1hJQ1Nkb0hHUlZ3SkxlNGthY1JqNXFHc0dkODFMUnhrcGFFUFZIU3ZXVldwVVk3ZGNYRmV5anMzajhCbEdNamFMS0p3bGVPRGZQVEs0cFJzNlBGeXZZNTBoT0hBdzIwWE9kRlNUY0ZBM2ZkZFl4clYyeXE4LUVudS1xMWlfcElCMmhVcFdVOGJacWt0RXVIVmlXekF1THhzM1JOTk1PSk9wcEU3Zw?oc=5"
-    },
-    {
-      "name": "The Fern Hotels & Resorts opens hotel in Mundhwa, Pune - ET Hospitalit",
+      "name": "Fern Hotels launches Habitat Pune, Mundhwa property - BW Hotelier",
       "reason": "not a fitness business",
       "detail": "no gym or fitness language in the item",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSTRwWlZjM3hJdGNiZGVZSGV4R2NZdm9UaF9Dd0FXbVNKNU1YaHI0dy1KX0hiVVRJdjg0aTVrNWViR1ZFRVozUWh5aEtYMW5Ob1RvV1lHMm41bnM1d1RLVi1nT0NzZ1dkbXZCZEpGNkZjMS1LX3RrWUp2QmVib2Q3X1pTYmEyelVBS3dJUU94eEpfTkUwZkxEdDFUZzY0ZWU1REFvYzBmMVdHZXZ5R0ZRMUJ4LWFXd1ZUXzFEXy1n0gHDAUFVX3lxTE5uRkFpenctcHdZeUJGVVdDLWd0OEJJV0drVTJvM3FMSWdPX3RLMHhRUjR4Ri1LYUFONGlvSC1kd21zSDFlMjJKQkhvV1BQT3Jvb2IzeEtNTURWaUgxdFB5bFdjNlI4S1pSVkhvTlc0Q0lCcE9jR25valhvS1hKWld2VzNvQWNtMEotQnlmYTlpOWxvWW4xckFfWi1UOE1EME5HYkNtR25PWHJsWkd0Z3VMVktzTEtYa2hCY0xxZEJpRnM3bw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQemNXNi1TdkxldzloOWZfZmw1RkNaTjZaa3VLc0xBOVYwazdHZExmXzBScmFoVHF0cnVQNkJmd2F0a2VzUWlBclcxUkpIbzM1ZGNMM1RCc2NPVU1QQlNUOFB0VlZ5QWVVNE9JR1dnekNlTWJCaWdTajVUVlJmd0NKNFBxWTZwbjRraUUwZW12Q2pzTlNNc0pV?oc=5"
     },
     {
-      "name": "In wellness push, Pune Municipal Corporation hunts for spots to set up",
+      "name": "Tungsten Fitness Club",
+      "reason": "outside Pune",
+      "detail": "no Pune reference in the item",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbXJDUjE2cDVRT1lXTVlDQkF2RVRVWTVMU0JjT295ajlWdjhMRWNVZFhGV3NCMDlOdEVSQTZEMEcwNUJuME9kdHF4ZWkyN3JqSkVOZUdocFZIQ2RpNWZLNU5WSlY0d1RyQUl4YmlObHJ4UHVVN3JkWVlOUlJLbzR1Njc1WFFsaU1HSnNGUXdLSFhNWlpnaVpBRkVSdGdQOW5Ic2dMTjEtaGVrSjlTZlQ0dnNQOVNMVFUxM0x1cUJMN3F2aEFGZkNwV3JzOXFNSW9GT042aTlSZmFua1NIMW5SMDFRWDMyQWJTTlBrZ2xnUWpOZ2x0QmfSAfsBQVVfeXFMT3RXUHI3RE4yallxeV9LVkNISzRrWmJOem1Jbzk3VElkOHJWbFZ2WExVdmpaZVNBY3l0YTNFdzI2eFh0Si04aTg4S21ycUthYnd4NGUwLWUyNy1xbmhrdEJGTVVBUkhOMlkxZUlMaTBpb19MZU5sRGlaczhqSU05UzBIa0MtckRfeXhHbjZ5NWYydmpUTTd2cEhCTXhNV1V1c3RmMUtrSjVTbk1lYTNBdi1JTklWODl4WEp4N3FLd1EyUXg1RWhkNnRhOWZzck8tcTBUMkVoaXkzRUN6Zk41c091RVQzZzBWYll0bU5McFVsbkx2ZGJTdnFtejA?oc=5"
+    },
+    {
+      "name": "Nimbus Realty and BOP.in launch branded residences in Noida Sector 168",
+      "reason": "not a fitness business",
+      "detail": "no gym or fitness language in the item",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZXZGNzh1TVJaaFdLSHN5Q0NUZXQ1S09VLS0tRVNZcVUxZW5WTExKX2pqVkZwbEJMNkd6eG11Vy0zWExEaGU1TURKMVN1RDRjc3J2eHVTY0Z2RDBtQ1dna25ta2JGSTJfQzlPa3JTUU16MWg0LVNqUHBXQXF3d2J5N3k4R3ZQSDBucjFIUDBuTGgtMF9QUm5hX05xWDBsLWhHdVRpUEI0RFU0Yy1ET01kTTRTZEF3Wl9NM1QwaVZxNmtFUQ?oc=5"
+    },
+    {
+      "name": "COMET Opens Its First Store in Pune at The Pavillion Mall - Indian Ret",
+      "reason": "not a fitness business",
+      "detail": "no gym or fitness language in the item",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPanp1N3F0UENTYXZUeE1Yb29GMTRJZW1JSkdzQ0kydjBXMk9XV1VsVTJDMXpTUi1jc1ZTNTN6dmxDYkVRWktvZENObzRKV3E4dG5nUzVWSzJmS0kwa3kzcEY0Vi1QS084S0NQOHVEZE5zbjd2RHcwWS05dWN5WEwtZDVXVWZldHkxdWRv?oc=5"
+    },
+    {
+      "name": "Shapoorji Pallonji launches 25 acres residential community in Pune - C",
+      "reason": "not a fitness business",
+      "detail": "no gym or fitness language in the item",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOekVOVDkxTVFUTXRxT055NDRZRXlSbTZTbDVwUmtWNWs1ZnNxODZreXAwN0Y4V0ZnYnJuWDM0YVNKWGtTaWlEY3ZMODhpOV9Jc0pSemZCNng1LTlUWFp6RW00Q0NXRXc5SmVVQUN3a2ZFc3dUM0lMQXA0X1J5cmFvWHRHSVdrRERsU3dQYUMyTG9xYlRCOG1vRnZQUFJiUTNvWlQzdHd2WjliSjltd0E?oc=5"
+    },
+    {
+      "name": "The Fern Hotels & Resorts opens hotel in Mundhwa, Pune - ETHospitality",
+      "reason": "not a fitness business",
+      "detail": "no gym or fitness language in the item",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOXN3bFZ0UFFvU093X3pYS0lQMzNqdExuRjNmZUhkS1NWdlVCSHRjczhLdUxuSFFNa0l1Z3F3OTVxLVBpWkp6QUNZVWpoakl1NlFMaHVDSkdaUDRmRTBKSnd0ZEItWnI5YldXRnN5dTQyNExvUzlfZnkybF9aaEphMkxvTktOZWpBeWFKRzBuMDhzUHBTVlJjOXBuXzZaS0VrOWV1YmJtQUFudTI3NldjRXp5bUw3dW5FQWZ5c0ZpMNIBxAFBVV95cUxNRi1IOFp2UXBXdWRueXdoMnZfdnpmenJXZ0lud1d4QmllQ0JiQ0JpVUU1bE0tTnBQSFc3REY2d3c4LWs0T1NhUWlvSzExWmNYd3ItZkM5YVg5Z3Vma2VNUFVBTkFnUFhqNjFqMl8zT2pPcXU3NGpSQTdBOTF5WlVWT0ZLd2ZwSFBJY3pxbDJ0YWVzMElxQlBtUVJVeDkyWFFySHY0WE8xdC0xVEc2bjRlVUZGM2ZuTTlBdkRPTll0U1Fwa2tD?oc=5"
+    },
+    {
+      "name": "Pune: Mansukh Mandaviya launches Olympic campaign",
+      "reason": "not a fitness business",
+      "detail": "no gym or fitness language in the item",
+      "source": "msn.com",
+      "url": "https://www.msn.com/en-in/health/fitness-and-exercise/pune-mansukh-mandaviya-launches-olympic-campaign/ar-AA2iwoXh"
+    },
+    {
+      "name": "Pune Scripts Olympic Dreams As Mandaviya Launches India First Olympic ",
+      "reason": "not a fitness business",
+      "detail": "no gym or fitness language in the item",
+      "source": "freepressjournal.in",
+      "url": "https://www.freepressjournal.in/pune/pune-scripts-olympic-dreams-as-mandaviya-launches-indias-first-olympic-film-at-fit-india-event"
+    },
+    {
+      "name": "Pune RTO To Conduct School Bus Fitness Checks Every Sunday, Special Dr",
+      "reason": "institutional, not a private gym",
+      "detail": "public body, school, hospital or sports authority",
+      "source": "freepressjournal.in",
+      "url": "https://www.freepressjournal.in/pune/pune-rto-to-conduct-school-bus-fitness-checks-every-sunday-special-drive-launched-for-student-safety"
+    },
+    {
+      "name": "Total Sports & Fitness expands footprint with Pune flagship store, eye",
+      "reason": "vendor, not a gym",
+      "detail": "this sells equipment or runs a store, it does not buy gym services",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVzFZYWVrdzk4SDk0M0Jrekd6R056U2NISkxyNC1USGFhU3FiQWM2d1RUbWdzWUpDcUlzVGlrQ28ySzkwWjE1RXJ3c3ZoVnNrYWd5SHNsNldJczRZcFczUkJXSXNyWEdtNWFNdTZmVkJyUTlhSW5UR2VPUEhtdzBLSlFKc2RsT0loYVFtdmt0ME9rMUxleXVjb3lnS1RQX1ZCS3QwTl9HQk9oQklZV3NDeERHNW4ya2MzLVhlbG9wckM5alBwLU5FUkNicTgzWGJzU0hGelhjT1lfWEswZUpsYW0zaXZQUm56WEdYT2Vwb1FXZmN1OHc?oc=5"
+    },
+    {
+      "name": "Assam doctor, 47, collapses at gym: Why sudden cardiac arrest happens ",
+      "reason": "not a business event",
+      "detail": "crime or accident report",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPODlISzV1ODZPS25KX2ZpUTV1YWhTUDdBZHBGenNjRTlVZFBrYUhSRzVpbUgtRGxiZHBhSUhnQktMRjduNjhTUnBuT0g1LU1ybW5OeWV4UktSZXdQYW5nSmlCLTF5WFlTWExCblVkZ0ZaZFlLblVlRTJhaGFGVHRUSFlVMG9YUlkwaU1YZHJuSGR1ZXhMZXhqYmdSalRQRlotWVpGSExjM09NejNnNWfSAbQBQVVfeXFMTXgxZzE1dVZXREl0U0pHUnFvdGlCbUVXQThyZE0wVlpHT3lnN3VPbkJ6ZmRwZXJxaVpRWWx3X3M4SHpHUW5oWmtOTXREdDRfVFVkVW43RUJmTTJPOC1Dci1JZXJ4bnhNaHFUV2RQY29LVHRLN1hzakdpVllxajFiN05uU08wQXpSY0hzSDdKMHE2dmM3VWR1R1MtYWFDMlljU2hpQU40dno3V05QelV3c1V5S0dZ?oc=5"
+    },
+    {
+      "name": "Fit India: On 100th Edition Of 'Sundays on Cycle', 100 Olympians Pedal",
       "reason": "no event",
       "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
-      "source": "timesofindia.indiatimes.com",
-      "url": "https://timesofindia.indiatimes.com/city/pune/in-wellness-push-pune-municipal-corporation-hunts-for-spots-to-set-up-health-centres-in-merged-villages/articleshow/95412878.cms"
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNFA4cVA2UTVDdG1FMkFhcHRSWHgtMzdZdHMzMEFCQ1c1NU12TWc5WmJZQmNleEFIRDFFWmJLclVway04LWJ4RzVQMloxT2tjV01kdm4wSVJHVWRYNktzNGY5Uy1XaU9YTGI0VmxSdkhaMUk4Mjlmc25Ib1lSWnZiMUpmRlNPN3V0aDNtNzRWQWhmOUxVR25ZSmwyVFpMZmE1TmxDalRjYkdDU1dKLWo1bG14ckR6NU1JcERDRWtOSVdDdnk3UlE?oc=5"
+    },
+    {
+      "name": "House of Malaka Spice launches new cocktail bar in Pune - Food & Bever",
+      "reason": "not a fitness business",
+      "detail": "no gym or fitness language in the item",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdEFZTXYxcjZ4T0NsajNhUU1hcFM3THAzMkRNMk81RUNvYW91VWhqSGhZdEpuOU1YMnhvb0Nvbm1QenZHUWRhMjMycUUwelltd2Q0M3d4TWRtLXN3Z1hCRDZuaHFXMUNKSjNEbkRVR3Juemc4ZWZaOWRkNTlUZWh0M2dxMTNlZGhvQ0x2dlRBOFhUdEkyMy1kc01n?oc=5"
     },
     {
       "name": "Why fitness clubs are becoming the new anchor assets in real estate - ",
@@ -404,18 +449,25 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CWmlodGxQOS1qSDhwNlBxNEEycTZVakViMDRaeWtJcW1CaHp1Mk9TT3BPb2lWY3lRUDF6TlRpYW1MUUJSSTh2bHRQX3BfZncxLTc5Q3hLNXNUYmE0ZHZPMWdqZ3JTWmItQWJkUjhB?oc=5"
     },
     {
-      "name": "Jerai Fitness Opens 16th Showroom and Experience Centre in Mumbai Andh",
-      "reason": "vendor, not a gym",
-      "detail": "this sells equipment or runs a store, it does not buy gym services",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ2h1NmtTUlZFMzYtMHo2UWtEdS1nc1o4X1VWOUIxejhiTDhoWTQ5cDMtVjF6TzFrX1BENXN3aDlfM3NVaUxqbUl5elE4SkF1ektoT21LQWMzNXY5X0hZOFJXcWM1NXktNFFSQ21jdVNfSDVSZlpPN3FNb3BVMlNXX1VWUnB6c25MaWJFRmctQnVYMUdVaWxiRUhWTkFHUWVBSlp1NkZ0emZ5VGM3?oc=5"
-    },
-    {
-      "name": "Gym to Jihad: Over 22 cases since 2019 expose how fitness centres beca",
+      "name": "Off the screen, onto the street: How Pune gets Gen Z moving - The Indi",
       "reason": "no event",
       "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOV3NGX3pGMGVaZGd2UDNOTEt1NkRraEhSMkFjaDVxdGFCWk5ya05nU0M3aVNTRGdRaEJ6NER0a2ZNdktkYy0wMTFFbmFHQWJqOEtWZ0Y3SUhVMEZNWUZyT2hVUko0cEw0WERpNUx4RjczazN5NFdpaHRlVkFjbklha1RJb0I2V3lRTG1maDNPNnozekNERkxtSXRDbXBQTjlLUmkxcWtuX3JsS2FBMVV5UEc2cDVmeEVyb19Ba3B1VGk5djdkczNEdWtlcU5CUUV3ay04MlhxR3jSAd4BQVVfeXFMUGVISmJkcEVaSFBQeVpUUWx4djBibmN0d2Y1SThjME1ZV2x2b01qQjVyVnFVaVR6N3lpYmIwT2dJWWt1ZGFJQ3JYMEVOellyT1F5SDRUbVpvUExObFdSNXdaak43aXlzanhmMTlybWM3VHBjT2ZrWmViY2owR1Z3RnVEWTZmanI4REMzV25lVHBRaGNyTDl3SG5lWnM3WWJ3R1NjaHZlV055OWZQTEYyeDBxRjhDejdISzkzUmdpY3B5UHRoanMwdi1lVlNlRGhOSWlWY2k5Z0xPYTM0Mm1R?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaVZWei1hRGduaWtkRVRRdEhaeld2ZjJ2NkRxSG84VExxQjREbEEyaFpIQW92N0swbXpaclFSY1lsb3JwcWltSXNzYmhZUU9qeHZQUzYySEN3NnliWUUxUHhBc2pMa09TN3dFSWVyeTdObVV2MVJ5alFvM3FJYUw2WEFEY0UzWms4TFlOei1TYWRuSW9yOUV0MXZKRWJRUE5pQmZKaXVQZVfSAa8BQVVfeXFMUHlDV3U5dldIYm85NXd3SHZGemM5QTVBNFJuX2pMUHVRd2h0MmJIa3h0WDl0QllsanJWaGVSU3IwN1B3dnJXUW9BRlZ2Tmh3N1MyZkNhTVhNdDVFLS1ZVUdNR2pIcUhBUWtYMlVmd2dmaGFDWTNldy1kTm9HWVQ4YUFPUkxOSTA3eXJXa2FjMEhva290UnpYYndvdW9taDNxZDl4bnpUc1R0cGVQeXlTRQ?oc=5"
+    },
+    {
+      "name": "Leejam Sports",
+      "reason": "outside Pune",
+      "detail": "no Pune reference in the item",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPa2dfYV91TG1JOFRTWXowQUR4T3BzWGlZYnhvZnphUWdwNm9CaHh2cVlCeXBxdVdjSU5xN0NHSHR6eWt3NjRsajJLUERqWUpBVEJ5T1loRDYtY183cnZ0MWtNYVBVN0tLV3QzQ0pYeS0wZ3FpODFETlJvOFV2Y3ZiNkJIa1c0UG0wa1IxTTd4cEJnT0o0cUN5ZVNObjBpSEdWQVpMQ2Y5U1hMM0NzOUs0clhfV2xNdzd3M3dybFRzRGNLSjB2UkVjc2VDSFhtVHlNYWcxU0pR?oc=5"
+    },
+    {
+      "name": "EBG Group, Universal Fitness Plan To Launch Premium Fitness Centres - ",
+      "reason": "could not identify the business",
+      "detail": "no readable business name in the headline",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVkxQS0zMzFGdjhSRFRSYk16XzU5M3Q5T3NncGt1NW5iWUpNMVFMQnBZb2FxcENKWkc1aDc5cG5Gb3YxTVpFbmJuVGZ1YTl0UUR0aTBoS3VEeFhRbkZQdVFNejdrYTA2WlE5V2NfV0FCbjZSV0l4UGVJV2l5dURaTlRRUG90MU82WFAxTmtmR2FIYXpJV0tnMDR2RnVaRF9FM3dQakRXVF9uOUotUXNZaWQwcmZhOWZDODJjZU9YSmJPRUHSAcgBQVVfeXFMUGxXWTVkVTlHaXNNNEltZ1U5bENzNmtXNTVvRnlrREtURGp0NkE3dFFkOWppN3lRNlVxcE9naWNxUUtBellzLWNFMF9YU0dZRGFnVEllMHN4X0d1ejVieXdRX2tVX2tsbm5EM1RUVlBBTGFyTThrYUwzWWUtQXdGUGN0ZHhpcG90TU5fSmFRaVlTVWFiMEs0MzBYZmZ5U0FhN3NXcGIyeVdBajBCZ2xmdGU0bnpFY3FVbGpOaFBrZWotVkhHR1ZobTY?oc=5"
     },
     {
       "name": "Atmantan Wellness Centre Marks A Decade at the Forefront of Integrated",
@@ -425,18 +477,11 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVkNxTG1nUmtEZ3VrOVFMQXQzb3pmSzhnTVBVbTBreUNNY05zc0l4aWVpM2ZhOFI5aDhieVZMLU1lcWpTQXRJeTZzUTR6MmgxeXNMN3R5cWFRRUY2SDlKSGFJS0JhekRNRzdCSjMwTmMwS1Q2Z1hKaGhVVDc1QXF5azRUamtkMFFPOXBuNHEtYkhZcTNMUkh5bXJlei1OTHlid2tubEZVUU9vT0xQNV9JQQ?oc=5"
     },
     {
-      "name": "Retail India News: Vault by Virat Kohli Opens New Fitness Club in Pani",
-      "reason": "vendor, not a gym",
-      "detail": "this sells equipment or runs a store, it does not buy gym services",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNblcxWmlvZW1LaS1CelN2dkxxMHVlRVdSS2FQSUNaTW5pOUxzOVZHTXE3S0tnaE5DSGM4SmF2R1B4Sk9IbGtUcWZldmRLLTJ2d0VZdmtKRDhiS3J1YVBKSndvdVA2MFpYaDlfcS1vT2JBdjRDOFJLNjUwamJqUEc5MEJGMmI1M0djUV9sLV85MGozak8yQjlTQ2lZbnlOOGdhWkt6Tw?oc=5"
-    },
-    {
-      "name": "Gym told members paying Rs 15,000 can train at any branch, denied acce",
+      "name": "Gym to Jihad: Over 22 cases since 2019 expose how fitness centres beca",
       "reason": "no event",
       "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNZ2g1TnlRVDM5eUtkLURKUjdJcGllOWlJQlpFUEZESVBjVjd0RmNrQlVJUFhHeHhfMTdiUmtER1J6cmprcVF2SEFMYlc2eS1zcVdCNmJkRUNTRTZ1NzViWGQtTmhZRWhRYmw2aWVZdTAxVDRkQm0zMDh5dEJkYk9FUHNKRUpRNkI0WGdJNUtHdXJIcVhTTFIwX3pZN29sRWtPUGE2SUxBWjVJdWZOSHNDMEY4bk95clpxY1BlR1U4V1NnMDU2aHduZ2F5UDRQSzhoY3I1Uy1nNjMzaTN2WUYycXNpRVpUSnhTTWllUTY2a0xQcWJLRzZad25BOVd0OFlhcnhZTFZDTkVtVWJyM096MFl0dTJkbDA3Y3ZNSWN3TmotWUlUbmstbFV30gGvAkFVX3lxTE5TbnFFck5fLUVnbXhMM1Q0QUJjZmRObFh3UUNYMVZHR1dkdTAxRFBTT2pjbWxNZnhDWGlQeEgwRTByUUxvWW1OUXZtVkpGSlhJRzdMOGxJUHMtQ3Vpb2ZuY09tZmhFSnVOdXkyc3paaURuaklScEtRLVRONEtGYVRFMHZYS3hlbGFyTTZZNU5XRklPUDFiVGl5MnJBNHh4eTdieENObTcwbkNzcTh5Yi1jcHh6aW5aQWJUcFlIMkhQeDcxTzREMVd6cjRIUnh4MW55eGlfdWJZRjY2T0ZvaXZaT0Ntd1JRZ3JUMFhrU0dOdm92N09OVURwbXpHTS1FQjFkbFBjckR2TS10RUVzS3VxaEY3WFBxTTcyT01LVXdKVFM2cnZWek00azlYTUR6TQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOV3NGX3pGMGVaZGd2UDNOTEt1NkRraEhSMkFjaDVxdGFCWk5ya05nU0M3aVNTRGdRaEJ6NER0a2ZNdktkYy0wMTFFbmFHQWJqOEtWZ0Y3SUhVMEZNWUZyT2hVUko0cEw0WERpNUx4RjczazN5NFdpaHRlVkFjbklha1RJb0I2V3lRTG1maDNPNnozekNERkxtSXRDbXBQTjlLUmkxcWtuX3JsS2FBMVV5UEc2cDVmeEVyb19Ba3B1VGk5djdkczNEdWtlcU5CUUV3ay04MlhxR3jSAd4BQVVfeXFMUGVISmJkcEVaSFBQeVpUUWx4djBibmN0d2Y1SThjME1ZV2x2b01qQjVyVnFVaVR6N3lpYmIwT2dJWWt1ZGFJQ3JYMEVOellyT1F5SDRUbVpvUExObFdSNXdaak43aXlzanhmMTlybWM3VHBjT2ZrWmViY2owR1Z3RnVEWTZmanI4REMzV25lVHBRaGNyTDl3SG5lWnM3WWJ3R1NjaHZlV055OWZQTEYyeDBxRjhDejdISzkzUmdpY3B5UHRoanMwdi1lVlNlRGhOSWlWY2k5Z0xPYTM0Mm1R?oc=5"
     },
     {
       "name": "Kolhapur: Former RBI Deputy Governor Inaugurates Bank Of India Branche",
@@ -446,75 +491,75 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbXhTV251RjFWNjdZdDZrUkplaXUzSlJMRlZaaFBPWFFBcmh4ZEpYazVUTXFfeW5tX2QwbVZmUUhoVWhTTUU3Ung0LXdkQ0Jsa1A0YnZESTBTXzc3V3ZSRWtXdlVERmxYMEctN3Rjc0plWk10T0RZdEstM2dVZ0d5UDF0NklJZGtHOUxUZFYzZW9VWkJnZkdKOGs5V3lVWlZXcVR5RDFUaWYzWFlmUTBvdWVBR29LOVBiVXN0NzRfOGs3ZjRuWUU3VktrLUF6UUF3dWfSAdcBQVVfeXFMUGROVEtVZl9PZy1sMFZZWDR5bDB1VmJYUFMxcEFCdjZzVmhFSFRWX3l5Zmt1clZyTzNmNG01U3phZnFIeENtOVA2bUFucGJBQUFOSmFOMF9CNlg1WE1zb2xOR0VYZUpDRGxsb3dQWXRwSDd2WmhRYUU5ZDVwWDg3SU4xVmp1MzY0ZVdqNi0yb3A4Nm1nUVVXUzFQbTdrckU1NFQxeUtSajFtSms1c2VOdDhJdDE5aHlIYXdKZ3ZjdV9wQXpxcFVtbkM2VF9Za0ZsUEZpd1A4Uk0?oc=5"
     },
     {
-      "name": "Stone-Pelting Attempt Disrupts Anti-Encroachment Drive In Pune Sayyed ",
+      "name": "Vinfast VF5 Review",
       "reason": "no event",
       "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
       "source": "Pune Mirror",
-      "url": "https://punemirror.com/city/pune/pune-sayyed-nagar-handewadi-anti-encroachment-drive-stone-pelting/"
+      "url": "https://punemirror.com/automobile/vinfast-vf5-review/"
     },
     {
-      "name": "Pune Metro One NCMC Card Now Available At All Line 3 Stations",
-      "reason": "no event",
-      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
-      "source": "Pune Mirror",
-      "url": "https://punemirror.com/news/one-pune-ncmc-metro-card-charges-fees-recharge-limits/"
-    },
-    {
-      "name": "Pune Grand Tour 2027: 25 Teams to Compete, 22 Accident-Prone Spots To ",
-      "reason": "no event",
-      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
-      "source": "Pune Mirror",
-      "url": "https://punemirror.com/city/pune/pune-grand-tour-2027-25-teams-to-compete-22-accident-prone-spots-to-be-fixed-in-60-days/"
-    },
-    {
-      "name": "Undri Residents say RMC Plants Still Run Day and Night Despite MPCB Sh",
-      "reason": "no event",
-      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
-      "source": "Pune Mirror",
-      "url": "https://punemirror.com/city/pune/undri-residents-say-rmc-plants-still-run-day-and-night-despite-mpcb-shutdown-order/"
-    },
-    {
-      "name": "Over 50 Pimpri-Chinchwad “Charitable” Hospitals Accused of Ignoring Ru",
-      "reason": "no event",
-      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
-      "source": "Pune Mirror",
-      "url": "https://punemirror.com/city/pcmc/over-50-pimpri-chinchwad-charitable-hospitals-accused-of-ignoring-rules-meant-to-help-the-poor/"
-    },
-    {
-      "name": "Marble Look Vitrified Tiles for Floors and Walls: A Complete Guide",
-      "reason": "no event",
-      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
-      "source": "Pune Mirror",
-      "url": "https://punemirror.com/lifestyle/marble-look-vitrified-tiles-for-floors-and-walls-a-complete-guide/"
-    },
-    {
-      "name": "Top Schools in Pune for Academic Excellence: A Complete Guide for Pare",
-      "reason": "no event",
-      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
-      "source": "Pune Mirror",
-      "url": "https://punemirror.com/pune-guides/educations/school-guides-comparisons/top-schools-in-pune-for-academic-excellence-a-complete-guide-for-parents/"
-    },
-    {
-      "name": "Hinjewadi Wipro Engineer Found Dead At PG, Infosys Boyfriend Arrested",
+      "name": "Pune Police Reports Decline in Koyta Incidents Amid Preventive Policin",
       "reason": "not a business event",
       "detail": "crime or accident report",
       "source": "Pune Mirror",
-      "url": "https://punemirror.com/city/pune/hinjewadi-wipro-engineer-found-dead-infosys-boyfriend-arrested/"
+      "url": "https://punemirror.com/city/pune/pune-koyta-incidents-decline-65-percent-mcoca-police-crackdown-2026/"
     },
     {
-      "name": "Best Schools in Pune for Holistic Development: A Complete Guide for Pa",
+      "name": "PMC Anti-Encroachment Drive: Over 18.84 Lakh Sq Ft Cleared in 13 Days",
       "reason": "no event",
       "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
       "source": "Pune Mirror",
-      "url": "https://punemirror.com/pune-guides/educations/school-guides-comparisons/best-schools-in-pune-for-holistic-development-a-complete-guide-for-parents/"
+      "url": "https://punemirror.com/city/pune/pune-pmc-anti-encroachment-drive-18-84-lakh-sq-ft-cleared/"
     },
     {
-      "name": "Pune Bus Commuters Hit As Contractor-Run PMPML Buses Record 22,271 Bre",
+      "name": "Salman Khan Maatrubhumi: A War Film Fighting A Battle Of Its Own",
       "reason": "no event",
       "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
       "source": "Pune Mirror",
-      "url": "https://punemirror.com/city/pune/pmpml-bus-breakdowns-contractor-operated-buses-pune-2026/"
+      "url": "https://punemirror.com/entertainment/salman-khans-maatrubhumi-a-war-film-fighting-a-battle-of-its-own/"
+    },
+    {
+      "name": "Two Men Allegedly Abducted and Tortured Over Relationship Dispute; One",
+      "reason": "not a business event",
+      "detail": "crime or accident report",
+      "source": "Pune Mirror",
+      "url": "https://punemirror.com/city/pune/pune-chandannagar-kidnapping-assault-relationship-dispute-one-arrested/"
+    },
+    {
+      "name": "₹20 for Bikes, ₹40 for Cars: PMC Proposes Steep Parking Fee Hike",
+      "reason": "no event",
+      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
+      "source": "Pune Mirror",
+      "url": "https://punemirror.com/city/pune/pune-pmc-parking-charges-hike-revised-parking-policy-2026/"
+    },
+    {
+      "name": "Comparing Four PGDM Programmes in Pune",
+      "reason": "no event",
+      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
+      "source": "Pune Mirror",
+      "url": "https://punemirror.com/pune-guides/educations/lexicon-mile-pibm-iiebm-indira-pgdm-comparison/"
+    },
+    {
+      "name": "Beyond the Court Attack: What Pune Crime Statistics Actually Reveal",
+      "reason": "not a business event",
+      "detail": "crime or accident report",
+      "source": "Pune Mirror",
+      "url": "https://punemirror.com/city/pune/pune-crime-statistics-2026-police-commissioner-amitesh-kumar-exclusive-interview/"
+    },
+    {
+      "name": "How to Compare MBA and PGDM Placements in Pune",
+      "reason": "no event",
+      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
+      "source": "Pune Mirror",
+      "url": "https://punemirror.com/pune-guides/educations/mba-placements-pune-salary-packages/"
+    },
+    {
+      "name": "Delimitation Bill: Maharashtra Could Get 72 MPs and 432 MLAs Amid Poli",
+      "reason": "no event",
+      "detail": "headline does not describe an opening, expansion, hire, funding or partnership",
+      "source": "Pune Mirror",
+      "url": "https://punemirror.com/maharashtra/maharashtra-delimitation-bill-2026-72-mps-432-mlas-uddhav-thackeray/"
     }
   ],
-  "ms": 23798
+  "ms": 26883
 }
